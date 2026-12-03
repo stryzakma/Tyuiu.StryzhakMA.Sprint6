@@ -35,5 +35,10 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task0.V3
         {
             MessageBox.Show("Задание: вычислить выражение y = (4*x^3) / (x^3 - 1).\nВыполнил: Стрыжак М.А.", "Справка");
         }
+
+        private void FormMain_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
