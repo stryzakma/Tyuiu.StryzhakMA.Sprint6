@@ -29,23 +29,23 @@
         private void InitializeComponent()
         {
             groupBox1 = new GroupBox();
+            pictureBox1 = new PictureBox();
             groupBox2 = new GroupBox();
-            groupBox3 = new GroupBox();
+            buttonInfo_SMA = new Button();
+            buttonDone_SMA = new Button();
+            textBoxStopStep_SMA = new TextBox();
+            textBoxStartStep_SMA = new TextBox();
             label2 = new Label();
             label3 = new Label();
-            textBoxStartStep_SMA = new TextBox();
-            textBoxStopStep_SMA = new TextBox();
-            label4 = new Label();
+            groupBox3 = new GroupBox();
             dataGridViewResult_SMA = new DataGridView();
+            label4 = new Label();
             backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
-            buttonDone_SMA = new Button();
-            buttonInfo_SMA = new Button();
-            pictureBox1 = new PictureBox();
             groupBox1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewResult_SMA).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // groupBox1
@@ -57,6 +57,15 @@
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Условие:";
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.Без_названия;
+            pictureBox1.Location = new Point(3, 27);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(640, 217);
+            pictureBox1.TabIndex = 0;
+            pictureBox1.TabStop = false;
             // 
             // groupBox2
             // 
@@ -73,16 +82,40 @@
             groupBox2.TabStop = false;
             groupBox2.Text = "Ввод данных:";
             // 
-            // groupBox3
+            // buttonInfo_SMA
             // 
-            groupBox3.Controls.Add(dataGridViewResult_SMA);
-            groupBox3.Controls.Add(label4);
-            groupBox3.Location = new Point(652, 12);
-            groupBox3.Name = "groupBox3";
-            groupBox3.Size = new Size(420, 438);
-            groupBox3.TabIndex = 0;
-            groupBox3.TabStop = false;
-            groupBox3.Text = "Вывод данных:";
+            buttonInfo_SMA.BackColor = SystemColors.Info;
+            buttonInfo_SMA.Location = new Point(403, 106);
+            buttonInfo_SMA.Name = "buttonInfo_SMA";
+            buttonInfo_SMA.Size = new Size(98, 48);
+            buttonInfo_SMA.TabIndex = 6;
+            buttonInfo_SMA.Text = "Справка";
+            buttonInfo_SMA.UseVisualStyleBackColor = false;
+            // 
+            // buttonDone_SMA
+            // 
+            buttonDone_SMA.BackColor = SystemColors.ActiveCaption;
+            buttonDone_SMA.Location = new Point(507, 58);
+            buttonDone_SMA.Name = "buttonDone_SMA";
+            buttonDone_SMA.Size = new Size(130, 102);
+            buttonDone_SMA.TabIndex = 5;
+            buttonDone_SMA.Text = "Выполнить";
+            buttonDone_SMA.UseVisualStyleBackColor = false;
+            buttonDone_SMA.Click += buttonDone_SMA_Click;
+            // 
+            // textBoxStopStep_SMA
+            // 
+            textBoxStopStep_SMA.Location = new Point(177, 75);
+            textBoxStopStep_SMA.Name = "textBoxStopStep_SMA";
+            textBoxStopStep_SMA.Size = new Size(136, 31);
+            textBoxStopStep_SMA.TabIndex = 4;
+            // 
+            // textBoxStartStep_SMA
+            // 
+            textBoxStartStep_SMA.Location = new Point(12, 75);
+            textBoxStartStep_SMA.Name = "textBoxStartStep_SMA";
+            textBoxStartStep_SMA.Size = new Size(135, 31);
+            textBoxStartStep_SMA.TabIndex = 3;
             // 
             // label2
             // 
@@ -102,28 +135,16 @@
             label3.TabIndex = 2;
             label3.Text = "Конец шага:";
             // 
-            // textBoxStartStep_SMA
+            // groupBox3
             // 
-            textBoxStartStep_SMA.Location = new Point(12, 75);
-            textBoxStartStep_SMA.Name = "textBoxStartStep_SMA";
-            textBoxStartStep_SMA.Size = new Size(135, 31);
-            textBoxStartStep_SMA.TabIndex = 3;
-            // 
-            // textBoxStopStep_SMA
-            // 
-            textBoxStopStep_SMA.Location = new Point(177, 75);
-            textBoxStopStep_SMA.Name = "textBoxStopStep_SMA";
-            textBoxStopStep_SMA.Size = new Size(136, 31);
-            textBoxStopStep_SMA.TabIndex = 4;
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(6, 27);
-            label4.Name = "label4";
-            label4.Size = new Size(93, 25);
-            label4.TabIndex = 0;
-            label4.Text = "Результат:";
+            groupBox3.Controls.Add(dataGridViewResult_SMA);
+            groupBox3.Controls.Add(label4);
+            groupBox3.Location = new Point(652, 12);
+            groupBox3.Name = "groupBox3";
+            groupBox3.Size = new Size(420, 438);
+            groupBox3.TabIndex = 0;
+            groupBox3.TabStop = false;
+            groupBox3.Text = "Вывод данных:";
             // 
             // dataGridViewResult_SMA
             // 
@@ -138,35 +159,14 @@
             dataGridViewResult_SMA.Size = new Size(318, 368);
             dataGridViewResult_SMA.TabIndex = 1;
             // 
-            // buttonDone_SMA
+            // label4
             // 
-            buttonDone_SMA.BackColor = SystemColors.ActiveCaption;
-            buttonDone_SMA.Location = new Point(507, 58);
-            buttonDone_SMA.Name = "buttonDone_SMA";
-            buttonDone_SMA.Size = new Size(130, 102);
-            buttonDone_SMA.TabIndex = 5;
-            buttonDone_SMA.Text = "Выполнить";
-            buttonDone_SMA.UseVisualStyleBackColor = false;
-            buttonDone_SMA.Click += this.buttonDone_SMA_Click;
-            // 
-            // buttonInfo_SMA
-            // 
-            buttonInfo_SMA.BackColor = SystemColors.Info;
-            buttonInfo_SMA.Location = new Point(403, 106);
-            buttonInfo_SMA.Name = "buttonInfo_SMA";
-            buttonInfo_SMA.Size = new Size(98, 48);
-            buttonInfo_SMA.TabIndex = 6;
-            buttonInfo_SMA.Text = "Справка";
-            buttonInfo_SMA.UseVisualStyleBackColor = false;
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.Image = Properties.Resources.Без_названия;
-            pictureBox1.Location = new Point(3, 27);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(640, 217);
-            pictureBox1.TabIndex = 0;
-            pictureBox1.TabStop = false;
+            label4.AutoSize = true;
+            label4.Location = new Point(6, 27);
+            label4.Name = "label4";
+            label4.Size = new Size(93, 25);
+            label4.TabIndex = 0;
+            label4.Text = "Результат:";
             // 
             // FormMain
             // 
@@ -182,13 +182,14 @@
             RightToLeft = RightToLeft.No;
             StartPosition = FormStartPosition.CenterScreen;
             Text = "FormMain";
+            Load += FormMain_Load;
             groupBox1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             groupBox2.ResumeLayout(false);
             groupBox2.PerformLayout();
             groupBox3.ResumeLayout(false);
             groupBox3.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewResult_SMA).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 

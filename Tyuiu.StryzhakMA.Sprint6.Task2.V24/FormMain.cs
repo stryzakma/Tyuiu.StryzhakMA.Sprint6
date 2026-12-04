@@ -44,5 +44,10 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task2.V24
         {
             MessageBox.Show("Задание: вывести таблицу значений функции F(x).\nВыполнил: Стрыжак М.А.", "Справка");
         }
+
+        private void FormMain_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
