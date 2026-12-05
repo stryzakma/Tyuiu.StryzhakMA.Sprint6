@@ -31,6 +31,7 @@
             System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
             System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
             groupBox1 = new GroupBox();
+            pictureBox1 = new PictureBox();
             groupBox2 = new GroupBox();
             buttonSave_SMA = new Button();
             buttonDone_SMA = new Button();
@@ -43,12 +44,11 @@
             chartResult_SMA = new System.Windows.Forms.DataVisualization.Charting.Chart();
             textBoxResult_SMA = new TextBox();
             label3 = new Label();
-            pictureBox1 = new PictureBox();
             groupBox1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)chartResult_SMA).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // groupBox1
@@ -60,6 +60,16 @@
             groupBox1.TabIndex = 0;
             groupBox1.TabStop = false;
             groupBox1.Text = "Условие:";
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.Без_названия__1_;
+            pictureBox1.Location = new Point(3, 27);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(568, 277);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 0;
+            pictureBox1.TabStop = false;
             // 
             // groupBox2
             // 
@@ -86,6 +96,7 @@
             buttonSave_SMA.TabIndex = 1;
             buttonSave_SMA.Text = "Сохранить";
             buttonSave_SMA.UseVisualStyleBackColor = false;
+            buttonSave_SMA.Click += buttonSave_SMA_Click;
             // 
             // buttonDone_SMA
             // 
@@ -108,6 +119,7 @@
             buttonInfo_SMA.TabIndex = 5;
             buttonInfo_SMA.Text = "Справка";
             buttonInfo_SMA.UseVisualStyleBackColor = false;
+            buttonInfo_SMA.Click += buttonInfo_SMA_Click;
             // 
             // textBoxStopStep_SMA
             // 
@@ -188,16 +200,6 @@
             label3.TabIndex = 3;
             label3.Text = "Результат";
             // 
-            // pictureBox1
-            // 
-            pictureBox1.Image = Properties.Resources.Без_названия__1_;
-            pictureBox1.Location = new Point(3, 27);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(568, 277);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox1.TabIndex = 0;
-            pictureBox1.TabStop = false;
-            // 
             // FormMain
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
@@ -211,12 +213,12 @@
             StartPosition = FormStartPosition.CenterScreen;
             Text = "FormMain";
             groupBox1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             groupBox2.ResumeLayout(false);
             groupBox2.PerformLayout();
             groupBox3.ResumeLayout(false);
             groupBox3.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)chartResult_SMA).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 

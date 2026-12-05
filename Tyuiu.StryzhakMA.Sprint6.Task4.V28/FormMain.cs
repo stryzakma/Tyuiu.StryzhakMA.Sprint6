@@ -56,8 +56,11 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task4.V28
                 MessageBox.Show("Ошибка ввода!", "Ошибка");
             }
         }
+
+
         private void buttonSave_SMA_Click(object sender, EventArgs e)
         {
+
             try
             {
                 string path = @"OutPutFileTask4V28.txt";
