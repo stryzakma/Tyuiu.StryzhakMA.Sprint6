@@ -15,7 +15,11 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task5.V3.Lib
                 {
                     string cleanLine = line.Replace(',', '.');
                     double num = Convert.ToDouble(cleanLine, System.Globalization.CultureInfo.InvariantCulture);
-                    values.Add(Math.Round(num, 3));
+
+                    if (num % 1 != 0)
+                    {
+                        values.Add(Math.Round(num, 3));
+                    }
                 }
             }
             return values.ToArray();
