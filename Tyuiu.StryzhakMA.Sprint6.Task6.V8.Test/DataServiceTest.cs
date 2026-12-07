@@ -20,7 +20,7 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task6.V8.Test
 
             File.WriteAllText(tempPath, testText);
 
-            string expected = "NnhEZ vpZoG RwZn RizdogMOZpCb GqzgGOOdwpd ztMvvn XVZeHq";
+            string expected = "RizdogMOZpCb GqzgGOOdwpd ztMvvn";
 
             string actual = ds.CollectTextFromFile(tempPath);
 

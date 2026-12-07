@@ -14,7 +14,7 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task6.V8.Lib
 
             foreach (string word in words)
             {
-                if (word.Contains("z") || word.Contains("Z"))
+                if (word.Contains("z"))
                 {
                     result.Append(word + " ");
                 }
