@@ -46,29 +46,36 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task7.V25
 
         private void buttonDone_SMA_Click(object sender, EventArgs e)
         {
-            if (matrix == null)
+            if (string.IsNullOrEmpty(path)) return;
+
+            try
             {
-                MessageBox.Show("Сначала загрузите файл!");
-                return;
-            }
+                
+                int[,] changedMatrix = ds.GetMatrix(path);
 
-            int[,] changedMatrix = ds.ChangeMatrix(matrix);
+                
+                dataGridViewOut_SMA.Rows.Clear();
+                dataGridViewOut_SMA.Columns.Clear();
 
-            dataGridViewOut_SMA.Rows.Clear();
-            dataGridViewOut_SMA.Columns.Clear();
-
-            for (int j = 0; j < changedMatrix.GetLength(1); j++)
-            {
-                dataGridViewOut_SMA.Columns.Add("col" + j, "Столбец " + j);
-            }
-
-            for (int i = 0; i < changedMatrix.GetLength(0); i++)
-            {
-                dataGridViewOut_SMA.Rows.Add();
+                
                 for (int j = 0; j < changedMatrix.GetLength(1); j++)
                 {
-                    dataGridViewOut_SMA.Rows[i].Cells[j].Value = changedMatrix[i, j];
+                    dataGridViewOut_SMA.Columns.Add("col" + j, "Столб " + j);
                 }
+
+                
+                for (int i = 0; i < changedMatrix.GetLength(0); i++)
+                {
+                    dataGridViewOut_SMA.Rows.Add();
+                    for (int j = 0; j < changedMatrix.GetLength(1); j++)
+                    {
+                        dataGridViewOut_SMA.Rows[i].Cells[j].Value = changedMatrix[i, j];
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Ошибка: " + ex.Message);
             }
         }
 
