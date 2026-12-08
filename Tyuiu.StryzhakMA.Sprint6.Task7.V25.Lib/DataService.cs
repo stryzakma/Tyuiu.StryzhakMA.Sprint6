@@ -32,7 +32,7 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task7.V25.Lib
             for (int i = 0; i < rows; i++)
             {
                
-                if (matrix[i, targetCol] % 5 == 0 && matrix[i, targetCol] != 0)
+                if (matrix[i, targetCol] % 5 == 0)
                 {
                     matrix[i, targetCol] = 2;
                 }
