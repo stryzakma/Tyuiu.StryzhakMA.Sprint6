@@ -30,16 +30,18 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task7.V25.Lib
             int rows = matrix.GetLength(0);
             int cols = matrix.GetLength(1);
 
+            int[,] newMatrix = (int[,])matrix.Clone();
             int targetCol = 6;
 
             for (int i = 0; i < rows; i++)
             {
-                if (matrix[i, targetCol] % 5 == 0)
+                int val = newMatrix[i, targetCol];
+                if (val % 5 == 0)
                 {
-                    matrix[i, targetCol] = 2;
+                    newMatrix[i, targetCol] = 2;
                 }
             }
-            return matrix;
+            return newMatrix;
         }
     }
 }
