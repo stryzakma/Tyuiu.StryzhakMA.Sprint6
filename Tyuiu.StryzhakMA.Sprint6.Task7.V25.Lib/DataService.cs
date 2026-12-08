@@ -9,7 +9,6 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task7.V25.Lib
             string[] lines = File.ReadAllLines(path);
             int rows = lines.Length;
             char separator = lines[0].Contains(";") ? ';' : ',';
-
             string[] firstLineElements = lines[0].Split(separator);
             int cols = firstLineElements.Length;
 
