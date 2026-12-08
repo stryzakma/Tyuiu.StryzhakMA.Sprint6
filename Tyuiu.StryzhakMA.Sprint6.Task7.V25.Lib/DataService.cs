@@ -35,10 +35,9 @@ namespace Tyuiu.StryzhakMA.Sprint6.Task7.V25.Lib
 
             for (int i = 0; i < rows; i++)
             {
-                int val = newMatrix[i, targetCol];
-                if (val % 5 == 0)
+                if (newMatrix[i, targetCol] % 5 == 0)
                 {
-                    newMatrix[i, targetCol] = 2;
+                    newMatrix[i, targetCol] = 2; // Заменяем на 2
                 }
             }
             return newMatrix;
